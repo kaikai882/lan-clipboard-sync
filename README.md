@@ -5,6 +5,15 @@
 ## 安装
 
 ```bash
+# 克隆仓库
+git clone https://github.com/kaikai882/lan-clipboard-sync.git
+cd lan-clipboard-sync
+
+# 创建虚拟环境 (推荐使用 uv)
+uv venv
+source .venv/bin/activate  # Linux/macOS
+# 或 .venv\Scripts\activate  # Windows
+
 # 安装依赖
 pip install pyperclip requests
 
